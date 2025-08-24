@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>shade.css - A Minimal Classless CSS Framework</title>
+  <link rel="stylesheet" href="style.min.css" />
+  <link rel="stylesheet" href="dark-theme.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <meta name="description" content="A minimal, classless CSS framework that styles your semantic HTML with clean, responsive design. No classes needed." />
+</head>
+
+<body>
+  <header>
+    <h1><i class="fas fa-layer-group"></i> shade.css</h1>
+    <p>Classless. Lightweight. Simple.</p>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#get-started">Get Started</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#examples">Examples</a></li>
+        <li><a href="#customization">Customization</a></li>
+        <li><a href="#philosophy">Philosophy</a></li>
+      </ul>
+    </nav>
+    <hr />
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About shade.css</h2>
+      <p>
+        shade.css is a minimal CSS framework that styles your clean HTML with no need for classes. 
+        Just add our stylesheet and your semantic markup becomes a professionally designed website.
+      </p>
+      <p>
+        We provide sensible defaults for all HTML elements while keeping things lightweight. 
+        Perfect for documentation, personal sites, prototypes, and any project where you want 
+        content to look great without complex frameworks.
+      </p>
+
+      <h3>Why Go Classless?</h3>
+      <p>
+        Classless frameworks work with your HTML structure as it is, without requiring you to learn custom classes:
+      </p>
+      <ul >
+        <li></i> Less complexity - no classes to learn or maintain</li>
+        <li></i> Better structure - encourages proper semantic HTML</li>
+        <li></i> More portable - content works across different systems</li>
+        <li></i> Faster development - focus on content, not styling decisions</li>
+      </ul>
+    </section>
+
+    <hr />
+
+    <section id="get-started">
+      <h2>Get Started Quickly</h2>
+
+      <h3>Installation Options</h3>
+
+      <h4>Download</h4>
+      <p>Core stylesheet:</p>
+      <p>
+        <a href="/style.min.css" download>
+          <i class="fas fa-download"></i> style.min.css (minified: 5.7KB)
+        </a>
+      </p>
+
+      <p>Optional themes:</p>
+      <p>
+        <a href="/light-theme.css" download><i class="fas fa-sun"></i> light-theme.css (0.47KB)</a> <br>
+        <a href="/dark-theme.css" download><i class="fas fa-moon"></i> dark-theme.css (0.47KB)</a>
+      </p>
+
+      <h4>CDN Link</h4>
+      <p>Use our CDN for quick setup:</p>
+      <pre><code>&lt;link rel="stylesheet" href="https://shade-css.pages.dev/style.min.css"&gt;</code></pre>
+
+      <h3>Basic Usage</h3>
+      <p>Add this to your <code>&lt;head&gt;</code> section:</p>
+      <pre><code>&lt;link rel="stylesheet" href="style.min.css"&gt;
+&lt;!-- or --&gt;
+&lt;link rel="stylesheet" href="https://shade-css.pages.dev/style.min.css"&gt;</code></pre>
+
+      <p>Add a theme if you want:</p>
+      <pre><code>&lt;link rel="stylesheet" href="dark-theme.css"&gt;
+&lt;!-- or --&gt;
+&lt;link rel="stylesheet" href="light-theme.css"&gt;</code></pre>
+
+      <p>That's it! Your HTML now has clean, responsive styling.</p>
+    </section>
+
+    <hr />
+
+    <section id="features">
+      <h2>What's Included</h2>
+      <p>shade.css styles all standard HTML elements beautifully:</p>
+
+      <h3>Typography</h3>
+      <ul>
+        <li>Responsive text that reads well on any device</li>
+        <li>Consistent spacing throughout your content</li>
+        <li>Well designed headings with clear hierarchy</li>
+        <li>Nice looking blockquotes, code blocks, and preformatted text</li>
+      </ul>
+
+      <h3>Layout</h3>
+      <ul >
+        <li>Mobile friendly responsive design</li>
+        <li>Comfortable reading width for content</li>
+        <li>Good spacing between sections</li>
+        <li>Flexible layout without complex grid systems</li>
+      </ul>
+
+      <h3>UI Elements</h3>
+      <ul >
+        <li>Clean button styles for interactive elements</li>
+        <li>Nice form controls with consistent styling</li>
+        <li>Responsive tables that work on all screens</li>
+        <li>Styled navigation and lists</li>
+      </ul>
+
+      <h3>Accessibility</h3>
+      <ul >
+        <li>Good color contrast for readability</li>
+        <li>Clear focus styles for keyboard navigation</li>
+        <li>Works with semantic HTML structure</li>
+        <li>Respects motion preferences</li>
+      </ul>
+    </section>
+
+    <hr />
+
+    <section id="examples">
+      <h2>HTML Examples</h2>
+      <p>See how shade.css styles standard HTML with no extra classes:</p>
+
+      <h3>Typography</h3>
+      <h1>Heading 1</h1>
+      <h2>Heading 2</h2>
+      <h3>Heading 3</h3>
+      <h4>Heading 4</h4>
+      <h5>Heading 5</h5>
+      <h6>Heading 6</h6>
+
+      <p>This is a paragraph. It has <strong>strong text</strong>, <em>emphasized text</em>,
+        and <a href="#">a link</a>. You can also use <code>inline code</code> and <abbr
+          title="Abbreviation">abbr</abbr>.</p>
+
+      <blockquote>
+        <p>This is a blockquote. It shows quoted content from another source.</p>
+        — Source
+      </blockquote>
+
+      <pre><code>// This is a code block
+function example() {
+  console.log('Hello, world!');
+}</code></pre>
+
+      <h3>Lists</h3>
+      <ul>
+        <li>Unordered list item 1</li>
+        <li>Unordered list item 2</li>
+        <li>Unordered list item 3</li>
+      </ul>
+
+      <ol>
+        <li>Ordered list item 1</li>
+        <li>Ordered list item 2</li>
+        <li>Ordered list item 3</li>
+      </ol>
+
+      <h3>Forms</h3>
+      <form>
+        <label for="name">Name</label>
+        <input type="text" id="name" placeholder="Your name">
+
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="Your email">
+
+        <label for="message">Message</label>
+        <textarea id="message" placeholder="Your message"></textarea>
+
+        <label for="options">Options</label>
+        <select id="options">
+          <option value="">Select an option</option>
+          <option value="1">Option 1</option>
+          <option value="2">Option 2</option>
+          <option value="3">Option 3</option>
+        </select>
+
+        <fieldset>
+          <legend>Checkboxes</legend>
+          <label><input type="checkbox"> Option 1</label>
+          <label><input type="checkbox"> Option 2</label>
+          <label><input type="checkbox"> Option 3</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Radio Buttons</legend>
+          <label><input type="radio" name="radio"> Option 1</label>
+          <label><input type="radio" name="radio"> Option 2</label>
+          <label><input type="radio" name="radio"> Option 3</label>
+        </fieldset>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+      </form>
+
+      <h3>Tables</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Date</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Project Alpha</td>
+            <td>Jan 15, 2024</td>
+            <td>Completed</td>
+          </tr>
+          <tr>
+            <td>Project Beta</td>
+            <td>Mar 22, 2024</td>
+            <td>In Progress</td>
+          </tr>
+          <tr>
+            <td>Project Gamma</td>
+            <td>Jun 05, 2024</td>
+            <td>Planning</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <hr />
+
+    <section id="customization">
+      <h2>Customization</h2>
+      <p>shade.css uses CSS variables for easy customization. Change these to match your style:</p>
+
+      <pre><code>:root {
+  --primary-color: #3498db;
+  --secondary-color: #2ecc71;
+  --accent-color: #e74c3c;
+  --text-color: #333333;
+  --background-color: #ffffff;
+  --border-color: #e0e0e0;
+  --font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --line-height: 1.6;
+  --border-radius: 4px;
+  --spacing-unit: 1rem;
+}</code></pre>
+
+      <h3>Make Your Own Theme</h3>
+      <p>Create a CSS file with your custom variables and include it after shade.css:</p>
+
+      <pre><code>&lt;link rel="stylesheet" href="style.css"&gt;
+&lt;link rel="stylesheet" href="custom-theme.css"&gt;</code></pre>
+
+      <h3>Add Your Own Styles</h3>
+      <p>Include your own CSS after shade.css for additional components:</p>
+
+      <pre><code>&lt;style&gt;
+  .custom-component {
+    /* Your styles here */
+  }
+&lt;/style&gt;</code></pre>
+    </section>
+
+    <hr />
+
+    <section id="philosophy">
+      <h2>Our Approach</h2>
+      <p>shade.css follows these principles:</p>
+      <ul >
+        <li></i><strong>No classes needed</strong> - works with plain HTML</li>
+        <li></i><strong>Accessible</strong> - good contrast and navigation</li>
+        <li></i><strong>Lightweight</strong> - small file size for fast loading</li>
+        <li></i><strong>Customizable</strong> - easy to change with CSS variables</li>
+        <li></i><strong>Content focused</strong> - makes your content look good</li>
+        <li></i><strong>Modern</strong> - uses current CSS features</li>
+      </ul>
+
+      <h3>Browser Support</h3>
+      <p>shade.css works in all modern browsers including:</p>
+      <ul >
+        <li>Chrome 90+</li>
+        <li>Firefox 88+</li>
+        <li>Safari 14+</li>
+        <li>Edge 90+</li>
+      </ul>
+      <p>Older browsers will still work with basic styling.</p>
+    </section>
+  </main>
+
+  <hr />
+
+  <footer style="text-align: center;">
+    <p>
+      &copy; <span id="year">2025</span>
+      <a href="https://github.com/2CBS/shade.css"><strong>shade.css</strong></a>. <br> Released under the <a href="https://github.com/2CBS/shade.css/blob/main/LICENSE">BSD Zero Clause License</a>.
+    </p>
+  </footer>
+
+  <hr />
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+
+</html>
